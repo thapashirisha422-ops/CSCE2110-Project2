@@ -10,7 +10,6 @@ TEAM MEMBERS
 
 INDIVIDUAL CONTRIBUTIONS
 
-
 Member A: Shirisha Thapa
 - Implemented the custom facility hash table and facility loader.
 - Added facility name search and category search.
@@ -23,7 +22,6 @@ Individual Reflection:
 I worked on the facility hash table and added the name search, category search, and category report for the Final submission. I reviewed how the facility functions connected to the main menu and tested the existing ID search after making changes. One issue I addressed was handling categories with different capitalization, so I updated the code to preserve the spelling of the first accepted category. I also tested duplicate facility names, invalid IDs, empty files, and hash collisions.
 
 Member B: Leah Rodriguez
-
 - Implemented CampusGraph using an adjacency list.
 - Developed building and connection loading with input validation.
 - Implemented BFS reachability and shortest-path searching.
@@ -35,7 +33,6 @@ Individual Reflection:
 I worked on the CampusGraph module to store buildings and their connections. I implemented BFS to find reachable buildings and shortest paths between locations. For the Final submission, I added the connectivity report to display building degrees, isolated buildings, and connected components.
 
 Member C: Aanchal Khadka
-
 - Implemented DepartmentTree and DepartmentLoader.
 - Developed department insertion, searching, and hierarchy display.
 - Implemented preorder, postorder, and level-order traversals.
@@ -58,6 +55,16 @@ Reviewer: Shirisha Thapa (Member A)
 Code Reviewed: CampusGraph.cpp by Leah Rodriguez (Member B)
 
 I reviewed the connection validation in CampusGraph.cpp, especially lines 241–250. The code checks for self-connections and duplicate connections before adding them to the graph. I also checked that connections are added in both directions and counted only once. These parts follow the project requirements, so no changes were needed.
+
+Reviewer: Leah Rodriguez (Member B)
+Code Reviewed: DepartmentTree.cpp by Aanchal Khadka (Member C)
+
+I reviewed how departments are added to the tree, how parent departments are checked, and the tree search functions. All code adhered to the project specification and so no alterations were required.
+
+Reviewer: Aanchal Khadka (Member C)
+Code Reviewed: FacilityHashTable.cpp by Shirisha Thapa (Member A)
+
+I reviewed how facilities are added to a hash table, how collisions are dealt with, how duplicate facility IDs are identified and how facilities can be searched for. Again, all code adhered to the project specification and so no alterations were required.
 
 All three members contributed to their assigned modules during Milestone 1. Additional features, integration, and testing were completed for the Final submission.
 
